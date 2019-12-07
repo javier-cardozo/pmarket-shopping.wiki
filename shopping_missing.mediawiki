@@ -15,7 +15,7 @@
 | GET
 | Búsqueda de lista de compras por usuario
 | /shoppings/audience/search/{user}
-| List<ShoppingMissingDTO>
+| "List<ShoppingMissingDTO>"
 |-
 |}
 
@@ -23,7 +23,9 @@
 Servicio para el alta, baja y modificación
 
 ====Ejemplo====
-* Body (requet):{
+* Body (requet):
+<source lang="javascript">
+{
     "name": "shoppingTest",
     "audience":
 	{
@@ -35,6 +37,7 @@ Servicio para el alta, baja y modificación
     "version": "7",
     "id": "5de44af1a1117a4dd55e17c1"
 }
+</source>
 
 ====Request====
 https://[host]/shoppings/save/
