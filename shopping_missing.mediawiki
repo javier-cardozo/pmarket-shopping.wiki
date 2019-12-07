@@ -15,7 +15,7 @@
 | GET
 | Búsqueda de lista de compras por usuario
 | /shoppings/audience/search/{user}
-| "List<ShoppingMissingDTO>"
+| <source lang="javascript">List<ShoppingMissingDTO></source>
 |-
 |}
 
