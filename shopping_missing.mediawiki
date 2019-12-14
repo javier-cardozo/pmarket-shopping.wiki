@@ -29,17 +29,17 @@
 |-
 | POST
 | Crea un carrito de compra al momento de entrar al local con la lista de compra seleccionada
-|(BETA) /shoppings/enter/chain/{chain}/store/{store}/user/{user}
+| (BETA) /shoppings/enter/chain/{chain}/store/{store}/user/{user}
 | ShoppingCartPromotionDTO
 |-
 | POST
 | Busca los datos del producto y promociones asociada al producto seleccionado dentro del local
-|(BETA) /shoppings/cart/chain/{chain}/store/{store}/product/search
+| (BETA) /shoppings/cart/chain/{chain}/store/{store}/product/search
 | ShoppingPromotionItemDTO
 |-
 | PUT
 | Crea/Modifica un producto del carrito de compras
-|(BETA) /cart/chain/{chain}/store/{store}/shopping/{shoppingCartId}/product/save
+| (BETA) /cart/chain/{chain}/store/{store}/shopping/{shoppingCartId}/product/save
 | ShoppingItemDTO
 |-
 |}
